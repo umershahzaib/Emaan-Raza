@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Dreamy pink night sky</title>
+  <desc id="desc">An illustrated placeholder with a pink gradient sky, stars and sparkles.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b0b17"/>
+      <stop offset=".48" stop-color="#3b132a"/>
+      <stop offset="1" stop-color="#160a15"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".4" r=".55">
+      <stop offset="0" stop-color="#ff8fc1" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="starGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="430" rx="360" ry="320" fill="url(#glow)"/>
+  <circle cx="400" cy="400" r="210" fill="none" stroke="#ffb6d5" stroke-opacity=".12"/>
+  <circle cx="400" cy="400" r="285" fill="none" stroke="#ffb6d5" stroke-opacity=".06"/>
+  <g fill="#ffe5f0">
+    <circle cx="126" cy="164" r="2.4"/>
+    <circle cx="236" cy="96" r="1.5" opacity=".7"/>
+    <circle cx="658" cy="200" r="2" opacity=".8"/>
+    <circle cx="710" cy="92" r="1.2" opacity=".6"/>
+    <circle cx="166" cy="378" r="1.5" opacity=".65"/>
+    <circle cx="646" cy="466" r="2.2"/>
+    <circle cx="572" cy="102" r="1.4" opacity=".55"/>
+    <circle cx="102" cy="608" r="1.8" opacity=".7"/>
+    <circle cx="708" cy="682" r="1.3" opacity=".5"/>
+    <circle cx="260" cy="728" r="2" opacity=".8"/>
+  </g>
+  <g filter="url(#starGlow)" fill="#ffd9e9">
+    <path d="M400 248c8 66 28 90 94 102-66 12-86 36-94 102-8-66-28-90-94-102 66-12 86-36 94-102Z"/>
+    <path d="M594 306c4 31 13 43 45 49-32 6-41 18-45 49-4-31-13-43-45-49 32-6 41-18 45-49Z" opacity=".7"/>
+    <path d="M218 510c3 24 10 33 35 37-25 5-32 14-35 38-4-24-11-33-36-38 25-4 32-13 36-37Z" opacity=".6"/>
+  </g>
+  <g fill="none" stroke="#ffb6d5" stroke-opacity=".2">
+    <path d="M168 210 244 266 330 232 394 302"/>
+    <path d="M536 580 604 536 684 566"/>
+  </g>
+  <g fill="#ffb6d5" opacity=".65">
+    <circle cx="168" cy="210" r="3"/>
+    <circle cx="244" cy="266" r="2"/>
+    <circle cx="330" cy="232" r="2.4"/>
+    <circle cx="394" cy="302" r="3"/>
+    <circle cx="536" cy="580" r="2.6"/>
+    <circle cx="604" cy="536" r="2"/>
+    <circle cx="684" cy="566" r="2.5"/>
+  </g>
+  <ellipse cx="400" cy="860" rx="300" ry="52" fill="#ff4fa3" opacity=".12" filter="url(#blur)"/>
+  <path d="M330 832c18-44 40-63 70-63s52 19 70 63" fill="none" stroke="#ffd9e9" stroke-opacity=".35" stroke-width="2"/>
+  <text x="400" y="912" fill="#ffd9e9" fill-opacity=".52" font-family="Georgia, serif" font-style="italic" font-size="42" text-anchor="middle">make a wish</text>
+</svg>

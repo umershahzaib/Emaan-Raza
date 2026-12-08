@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Elegant pink bow</title>
+  <desc id="desc">An illustrated placeholder with a large elegant pink bow on a dark background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0a15"/>
+      <stop offset=".5" stop-color="#301025"/>
+      <stop offset="1" stop-color="#120811"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe5f0"/>
+      <stop offset=".4" stop-color="#ff9dc8"/>
+      <stop offset=".75" stop-color="#ff4fa3"/>
+      <stop offset="1" stop-color="#c52c70"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff4fa3" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="470" r="340" fill="url(#glow)"/>
+  <circle cx="400" cy="460" r="280" fill="none" stroke="#ffb6d5" stroke-opacity=".1"/>
+  <g transform="translate(400 470) rotate(-7)">
+    <path d="M-12 16C-90-54-234-82-262 4c-26 80 78 154 238 76Z" fill="url(#ribbon)" filter="url(#soft)"/>
+    <path d="M12 16C90-54 234-82 262 4c26 80-78 154-238 76Z" fill="url(#ribbon)" filter="url(#soft)"/>
+    <path d="M-46 44C-114 18-206 30-216 92c-9 60 70 98 164 22Z" fill="url(#ribbon)" opacity=".85"/>
+    <path d="M46 44C114 18 206 30 216 92c9 60-70 98-164 22Z" fill="url(#ribbon)" opacity=".85"/>
+    <path d="M-74 106c-20 92-34 178-20 260 26-12 50-34 66-62 17 34 40 62 74 84 8-94 2-190-20-276Z" fill="url(#ribbon)" opacity=".9"/>
+    <path d="M74 106c20 92 34 178 20 260-26-12-50-34-66-62-17 34-40 62-74 84-8-94-2-190 20-276Z" fill="url(#ribbon)" opacity=".75"/>
+    <ellipse cx="0" cy="18" rx="52" ry="46" fill="#ffd9e9"/>
+    <ellipse cx="0" cy="18" rx="33" ry="28" fill="#ff8fc1" opacity=".55"/>
+    <path d="M-196 8c38-16 90 4 122 34" fill="none" stroke="#fff7fb" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+    <path d="M196 8C158-8 106 12 74 42" fill="none" stroke="#fff7fb" stroke-opacity=".22" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffe5f0">
+    <path d="M620 190c3 25 11 35 37 39-26 4-34 14-37 39-4-25-12-35-38-39 26-4 34-14 38-39Z" opacity=".7"/>
+    <circle cx="174" cy="234" r="2.5" opacity=".7"/>
+    <circle cx="660" cy="690" r="2" opacity=".6"/>
+  </g>
+  <ellipse cx="400" cy="862" rx="260" ry="48" fill="#ff4fa3" opacity=".12" filter="url(#blur)"/>
+  <text x="400" y="918" fill="#ffd9e9" fill-opacity=".5" font-family="Georgia, serif" font-style="italic" font-size="42" text-anchor="middle">tied with love</text>
+</svg>

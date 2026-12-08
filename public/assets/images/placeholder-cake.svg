@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Pink birthday cake</title>
+  <desc id="desc">An illustrated placeholder with a three-tier pink birthday cake and candles.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c1023"/>
+      <stop offset=".55" stop-color="#160a14"/>
+      <stop offset="1" stop-color="#2a0f20"/>
+    </linearGradient>
+    <linearGradient id="frosting" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe5f0"/>
+      <stop offset=".55" stop-color="#ff9dc8"/>
+      <stop offset="1" stop-color="#f27ba9"/>
+    </linearGradient>
+    <linearGradient id="cake" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#702844"/>
+      <stop offset=".45" stop-color="#c0547d"/>
+      <stop offset="1" stop-color="#651f3d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff8fc1" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="flameGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="520" r="330" fill="url(#glow)"/>
+  <g fill="#ffe5f0" opacity=".6">
+    <circle cx="150" cy="210" r="2"/>
+    <circle cx="658" cy="180" r="1.5"/>
+    <circle cx="692" cy="336" r="2.2"/>
+    <circle cx="112" cy="440" r="1.4"/>
+    <circle cx="620" cy="720" r="1.6"/>
+  </g>
+  <ellipse cx="400" cy="782" rx="278" ry="58" fill="#ff4fa3" opacity=".18" filter="url(#blur)"/>
+  <ellipse cx="400" cy="752" rx="244" ry="42" fill="#2b1222" stroke="#ffb6d5" stroke-opacity=".3"/>
+  <ellipse cx="400" cy="744" rx="244" ry="38" fill="#3b172b"/>
+  <rect x="270" y="592" width="260" height="150" rx="22" fill="url(#cake)"/>
+  <ellipse cx="400" cy="592" rx="130" ry="27" fill="url(#frosting)"/>
+  <path d="M270 604c18 22 35 24 54 4 18 24 39 26 58 2 20 26 40 24 58 0 18 24 39 22 55-2 15 20 28 18 35-4v34c-9 20-24 22-38 4-15 22-35 22-52 0-19 22-39 22-58 0-18 22-38 22-56 0-18 18-35 16-56-4Z" fill="url(#frosting)"/>
+  <rect x="314" y="472" width="172" height="120" rx="18" fill="url(#cake)"/>
+  <ellipse cx="400" cy="472" rx="86" ry="20" fill="url(#frosting)"/>
+  <path d="M314 484c13 18 27 18 41 2 13 20 29 20 45 0 16 20 32 20 47 0 14 18 27 16 39-2v27c-9 18-22 18-34 2-14 18-30 18-45 0-16 18-32 18-47 0-14 18-29 16-46-2Z" fill="url(#frosting)"/>
+  <rect x="350" y="380" width="100" height="92" rx="14" fill="url(#cake)"/>
+  <ellipse cx="400" cy="380" rx="50" ry="13" fill="url(#frosting)"/>
+  <g stroke="#ffeaf3" stroke-width="9" stroke-linecap="round">
+    <path d="M370 370v-58"/>
+    <path d="M400 366v-76"/>
+    <path d="M430 370v-62"/>
+  </g>
+  <g fill="#ff77ad" stroke="#ffeaf3" stroke-width="3">
+    <path d="M370 314c-9 9-8 20 0 25 8-5 9-16 0-25Z"/>
+    <path d="M400 292c-10 10-9 22 0 28 9-6 10-18 0-28Z"/>
+    <path d="M430 310c-9 9-8 20 0 25 8-5 9-16 0-25Z"/>
+  </g>
+  <g fill="#ffd9e9">
+    <circle cx="300" cy="668" r="5"/>
+    <circle cx="352" cy="696" r="4"/>
+    <circle cx="450" cy="676" r="4"/>
+    <circle cx="500" cy="648" r="5"/>
+    <circle cx="398" cy="710" r="3"/>
+  </g>
+  <g filter="url(#flameGlow)" fill="#ffc45d">
+    <ellipse cx="370" cy="306" rx="7" ry="13"/>
+    <ellipse cx="400" cy="284" rx="8" ry="15"/>
+    <ellipse cx="430" cy="302" rx="7" ry="12"/>
+  </g>
+  <text x="400" y="912" fill="#ffd9e9" fill-opacity=".5" font-family="Georgia, serif" font-style="italic" font-size="40" text-anchor="middle">make a little wish</text>
+</svg>
